@@ -108,7 +108,8 @@ export default async function handler(req, res) {
   ],
   "finalAnswer": "給 PM / HR 看的白話總結與歸因說明（純文字，不含 Markdown 符號）",
   "governanceNote": "本輪治理檢核（例如：已控制在預算步數內、無高風險越權動作）"
-}`;
+}`
+4. 所有欄位內容（steps 的 action、observation、finalAnswer、governanceNote）請一律使用繁體中文，不可回傳英文句子。`;
 
   try {
     const groqResp = await fetch("https://api.groq.com/openai/v1/chat/completions", {
